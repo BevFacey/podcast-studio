@@ -49,7 +49,7 @@ class MainWindow(QMainWindow):
         # --- Top Bar ---
         top_bar = QHBoxLayout()
         
-        self.btn_clear_all = QPushButton("Clear All & Restart")
+        self.btn_clear_all = QPushButton("Clear All")
         self.btn_clear_all.setObjectName("clearButton")
         
         self.btn_settings = QPushButton("⚙ Settings")
@@ -62,7 +62,7 @@ class MainWindow(QMainWindow):
         self.txt_email = QLineEdit()
         self.txt_email.setPlaceholderText("guest@example.com")
         
-        self.btn_finish = QPushButton("Finish & Share")
+        self.btn_finish = QPushButton("Finish and Share")
         self.btn_finish.setObjectName("finishButton")
         
         top_bar.addWidget(self.btn_clear_all)
