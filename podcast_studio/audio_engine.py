@@ -8,7 +8,8 @@ from scipy.io import wavfile
 from PySide6.QtCore import QObject, Signal, QTimer
 
 
-SAMPLE_RATE = 44100
+#SAMPLE_RATE = 44100
+SAMPLE_RATE = 24000
 CHANNELS = 1  # Always record/play mono
 BLOCK_SIZE = 1024
 MAX_RECORDING_SECONDS = 5400  # 1.5 hours
